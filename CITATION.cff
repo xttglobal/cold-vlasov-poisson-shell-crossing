@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this formalisation, please cite the paper and this repository."
+title: "Cold self-gravitating matter in three dimensions past the first shell crossing: Lean formalisation"
+authors:
+  - given-names: Julius
+    family-names: Chandler
+    affiliation: XTT
+    orcid: "https://orcid.org/0009-0002-4023-0380"
+repository-code: "https://github.com/xttglobal/cold-vlasov-poisson-shell-crossing"
+license: Apache-2.0
+version: "1.0.0"
+date-released: 2026-12-17
+keywords:
+  - "Vlasov–Poisson equation"
+  - "cold matter"
+  - "shell crossing"
+  - "Lagrangian sheets"
+  - "weak uniqueness"
+  - "mean-field limit"
+  - "Lean 4"
