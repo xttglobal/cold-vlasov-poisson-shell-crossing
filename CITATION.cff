@@ -18,3 +18,14 @@ keywords:
   - "weak uniqueness"
   - "mean-field limit"
   - "Lean 4"
+preferred-citation:
+  type: unpublished
+  title: "Cold self-gravitating matter in three dimensions past the first shell crossing"
+  authors:
+    - given-names: Julius
+      family-names: Chandler
+      affiliation: XTT
+      orcid: "https://orcid.org/0009-0002-4023-0380"
+  doi: "10.5281/zenodo.25401573"
+  url: "https://doi.org/10.5281/zenodo.25401573"
+  year: 2026

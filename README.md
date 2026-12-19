@@ -1,6 +1,6 @@
 # Cold self-gravitating matter in three dimensions past the first shell crossing
 
-Paper: *Cold self-gravitating matter in three dimensions past the first shell crossing* (link to be added).
+Paper: *Cold self-gravitating matter in three dimensions past the first shell crossing* ([doi:10.5281/zenodo.25401573](https://doi.org/10.5281/zenodo.25401573)).
 
 Julius Chandler, XTT. The results, proofs and Lean formalisation in the paper and in this repository were produced by AI systems in research directed by the author at XTT.
 
